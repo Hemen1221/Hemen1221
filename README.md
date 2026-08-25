@@ -1,16 +1,17 @@
-## Hi there 👋
+TOP RATED ELITE Frontend Developer | React & UI/UX Specialist
 
-<!--
-**Hemen1221/Hemen1221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I transform designs into pixel-perfect, high-performance, and responsive websites. If you have a Figma/Adobe XD design or an idea that needs to come to life on the web, I am here to help.
 
-Here are some ideas to get you started:
+I guarantee 100% satisfaction and code that is clean, fast, and SEO-friendly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I specialize in:
+- Modern UI: React.js | Next.js | Tailwind CSS | Bootstrap
+- Languages: HTML5 | CSS3 | JavaScript (ES6+) | TypeScript
+- Design Conversion: Figma to React | PSD to HTML | Adobe XD to Web
+- Performance: Speed optimization and mobile-responsive layouts
+
+I focus on the User Experience (UX) to ensure your visitors stay on the page. I don’t just build websites; I build interfaces that convert users into customers.
+
+You can see my recent frontend projects in my portfolio below.
+
+Ready to bring your project to life? Let's hop on a 15-minute call to discuss your vision! :)
